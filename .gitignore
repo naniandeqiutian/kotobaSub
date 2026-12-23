@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Secrets and user runtime data
+.env
+.env.*
+config.json
+*.key
+appdata*/
+packaged_data*/
+data/
+logs/
+portable.flag
+api_key*
+
+# Downloaded / built artifacts
+wheels/
+downloads/
+models/
+dist/
+build/
+tools/
+output/
+*.log
+
+# Local tests and media (do not publish third-party videos/audio)
+test_assets/
+test_output/
+reports/
+*.srt
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.flac
+*.wav
+*.mp3
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
